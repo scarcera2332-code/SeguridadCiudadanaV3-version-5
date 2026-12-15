@@ -1,0 +1,40 @@
+SEGURIDAD CIUDADANA - Versión mejorada (Ley N.º 27933)
+======================================================
+
+CÓMO ABRIRLO EN ANDROID STUDIO
+1. Descomprime el zip en una carpeta cuya ruta NO tenga caracteres raros
+   (por ejemplo: C:\Proyectos\SeguridadCiudadana).
+2. En Android Studio: File > Open  y elige la carpeta descomprimida
+   (la que contiene "gradlew" y "settings.gradle.kts").
+3. Espera a que termine el "Gradle Sync" (barra inferior). La primera vez
+   descarga dependencias, necesita internet y puede tardar varios minutos.
+   Android Studio crea solo el archivo local.properties con la ruta de tu SDK.
+4. Elige un emulador y pulsa el botón verde Run 'app' (Mayús+F10).
+
+CUENTAS DE PRUEBA
+- Ciudadano:     ciudadano@gmail.com   /  123456
+- Administrador: admin@gmail.com       /  admin123
+(Escríbelas en la pestaña "Ingresar" y marca la casilla de términos.)
+
+QUÉ PROBAR
+- Administrador: pestaña "Dashboard" y "Moderar y derivar incidentes".
+- Ciudadano: pestaña "Mi panel", y en "Registrar" la categoría
+  "Violencia familiar / sexual" (reporte privado) y la casilla de veracidad.
+- Emergencias: sección "¿Qué puedo hacer como ciudadano?".
+- Dashboard: "Mapa del Delito" con vista "Mapa de calor" (amarillo = pocos
+  reportes, rojo = muchos) o "Puntos", y filtros por periodo y distrito.
+- Detalle de un reporte: "Historial del reporte" (cada derivación, respuesta
+  y cambio de estado). Para eliminar un reporte hay que escribir un motivo,
+  y queda en "Reportes eliminados recientemente" del Dashboard.
+- Registrar: escribe la avenida o jirón y pulsa "Ubicar dirección en el
+  mapa": el punto se coloca solo en su zona. Si no tocas el mapa, al guardar
+  se ubica automáticamente. Necesita internet y un emulador con Google Play.
+
+REQUISITOS
+- Android Studio reciente (el proyecto usa Gradle 9.5 y Android Gradle Plugin 9.3).
+- Internet: el mapa (MapLibre / OpenStreetMap) se carga en línea.
+
+NOTA
+Las cuentas nuevas se guardan localmente y se conservan al cerrar la app.
+Los incidentes sí se guardan en el teléfono (base de datos Room).
+Consulta README.md para las funciones de la version 5 y las instrucciones actualizadas.
